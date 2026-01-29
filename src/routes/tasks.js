@@ -1,9 +1,10 @@
 const express = require('express');
+const validateTask = require('../middleware/vadliateTask');
 const router = express.Router();
 const pool = require('../db');
 
 // Create task
-router.post('/', async (req, res) => {
+router.post('/', validateTask, async (req, res) => {
     const { user_id, title } = req.body;
     try {
         const result = await pool.query(
