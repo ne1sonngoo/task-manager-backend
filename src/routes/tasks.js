@@ -1,5 +1,5 @@
 const express = require('express');
-const validateTask = require('../middleware/vadliateTask');
+const validateTask = require('../middleware/validateTask');
 const router = express.Router();
 const pool = require('../db');
 
